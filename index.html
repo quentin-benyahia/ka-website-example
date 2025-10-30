@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Kaus-Australis - Association d'Astronomie</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="bg-gray-900 text-white">
+        <!-- Navigation -->
+        <nav
+            class="fixed top-0 w-full bg-black/80 backdrop-blur-sm z-50 border-b border-purple-900/30"
+        >
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-3">
+                        <div class="text-2xl font-bold text-purple-400">🌟</div>
+                        <h1
+                            class="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent"
+                        >
+                            KAUS-AUSTRALIS
+                        </h1>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button
+                        id="mobile-menu-btn"
+                        class="md:hidden text-white p-2"
+                    >
+                        <i class="fas fa-bars"></i>
+                    </button>
+
+                    <!-- Desktop menu -->
+                    <ul class="hidden md:flex space-x-6">
+                        <li>
+                            <a href="index.html" class="nav-link active"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a href="activites.html" class="nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="nav-link">Info K-A</a>
+                        </li>
+                        <li>
+                            <a href="formations.html" class="nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="nav-link">À propos</a>
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile menu -->
+                <div id="mobile-menu" class="md:hidden hidden mt-4 pb-4">
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" class="block nav-link active"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a href="activites.html" class="block nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="block nav-link"
+                                >Info K-A</a
+                            >
+                        </li>
+                        <li>
+                            <a href="formations.html" class="block nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="block nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="block nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="block nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="block nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="block nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="block nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="block nav-link"
+                                >À propos</a
+                            >
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="block nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section
+            class="relative h-screen flex items-center justify-center overflow-hidden"
+        >
+            <!-- Background with stars animation -->
+            <div class="stars-bg absolute inset-0"></div>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-purple-900/20 to-gray-900"
+            ></div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+                <div class="mb-8">
+                    <div class="text-6xl mb-4 animate-pulse">🌌</div>
+                    <h1
+                        class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent"
+                    >
+                        KAUS-AUSTRALIS
+                    </h1>
+                    <div class="text-xl md:text-2xl mb-4 text-purple-200">
+                        Association d'astronomie
+                    </div>
+                    <div class="text-lg text-gray-300 mb-2">
+                        Centre de formation spécialisé 1★ 2★ 3★ AFA
+                    </div>
+                    <div class="text-md text-gray-400">
+                        Basé à Thorens-Glières & Publier
+                    </div>
+                </div>
+
+                <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                    Découvrez les merveilles de l'univers avec notre
+                    association.<br />
+                    Entre Annecy et Annemasse, explorez l'astronomie à travers
+                    nos formations et activités.
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="activites.html" class="btn-primary">
+                        <i class="fas fa-telescope mr-2"></i>
+                        Découvrir nos activités
+                    </a>
+                    <a href="formations.html" class="btn-secondary">
+                        <i class="fas fa-graduation-cap mr-2"></i>
+                        Nos formations
+                    </a>
+                </div>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div
+                class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"
+            >
+                <i class="fas fa-chevron-down text-purple-400 text-2xl"></i>
+            </div>
+        </section>
+
+        <!-- Welcome Section -->
+        <section class="py-20 bg-gradient-to-b from-gray-900 to-gray-800">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-6 text-white">
+                        Bienvenue sur le site de Kaus-Australis
+                    </h2>
+                    <div
+                        class="w-24 h-1 bg-gradient-to-r from-purple-400 to-blue-400 mx-auto mb-8"
+                    ></div>
+                    <p
+                        class="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed"
+                    >
+                        Association d'astronomie dont les activités sont basées
+                        principalement à Thorens-Glières (74), entre Annecy et
+                        Annemasse.
+                    </p>
+                </div>
+
+                <!-- Live Contact Feature -->
+                <div class="max-w-md mx-auto mb-16">
+                    <div
+                        class="bg-gradient-to-r from-purple-600 to-blue-600 p-6 rounded-2xl text-center shadow-2xl"
+                    >
+                        <div class="text-3xl mb-4">💬</div>
+                        <h3 class="text-lg font-semibold mb-2">Nouveau !</h3>
+                        <p class="text-sm mb-4 opacity-90">
+                            Essayez de contacter en direct un de nos membres
+                            selon disponibilité.
+                        </p>
+                        <button
+                            class="bg-white text-purple-600 px-6 py-2 rounded-full font-medium hover:bg-gray-100 transition-colors"
+                        >
+                            Dialoguer en direct
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section class="py-20 bg-gray-800">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold mb-6 text-white">
+                        Nos Activités
+                    </h2>
+                    <div
+                        class="w-24 h-1 bg-gradient-to-r from-purple-400 to-blue-400 mx-auto mb-8"
+                    ></div>
+                    <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                        Notre association a pour principal but de promouvoir
+                        l'astronomie à travers diverses activités accessibles à
+                        tout public (adulte & enfant)
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Animation Card -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">✨</div>
+                        <h3
+                            class="text-xl font-semibold mb-3 text-center text-purple-400"
+                        >
+                            Animation "la tête dans les étoiles"
+                        </h3>
+                        <p class="text-gray-300 text-center">
+                            Découvrez les merveilles cachées du ciel lors de nos
+                            soirées d'observation
+                        </p>
+                    </div>
+
+                    <!-- Formation 1★ -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">🌟</div>
+                        <h3
+                            class="text-xl font-semibold mb-3 text-center text-yellow-400"
+                        >
+                            Formation "AFA 1ère étoile"
+                        </h3>
+                        <p class="text-gray-300 text-center">
+                            Apprenez les bases de la mécanique céleste et
+                            découvrez l'astronomie
+                        </p>
+                    </div>
+
+                    <!-- Formation 2★ -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">⭐⭐</div>
+                        <h3
+                            class="text-xl font-semibold mb-3 text-center text-blue-400"
+                        >
+                            Formation "AFA 2ème étoile"
+                        </h3>
+                        <p class="text-gray-300 text-center">
+                            Évoluez dans vos connaissances instrumentales &
+                            observationnelles
+                        </p>
+                    </div>
+
+                    <!-- Formation 3★ -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">⭐⭐⭐</div>
+                        <h3
+                            class="text-xl font-semibold mb-3 text-center text-cyan-400"
+                        >
+                            Formation "AFA 3ème étoile"
+                        </h3>
+                        <p class="text-gray-300 text-center">
+                            Acquérez les bases des techniques
+                            d'astrophotographie
+                        </p>
+                    </div>
+
+                    <!-- Formation K-A -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">🔭</div>
+                        <h3
+                            class="text-xl font-semibold mb-3 text-center text-green-400"
+                        >
+                            Formation "K-A MATÉRIEL & OBS"
+                        </h3>
+                        <p class="text-gray-300 text-center">
+                            Exploitez au mieux votre instrument d'observation
+                        </p>
+                    </div>
+
+                    <!-- Formations PRO -->
+                    <div
+                        class="activity-card border-dashed border-2 border-purple-400"
+                    >
+                        <div class="text-4xl mb-4 text-center">🚀</div>
+                        <h3
+                            class="text-xl font-semibold mb-3 text-center text-purple-400"
+                        >
+                            Formations PRO
+                        </h3>
+                        <p class="text-gray-300 text-center mb-4">
+                            En cours de préparation...
+                        </p>
+                        <ul class="text-sm text-gray-400 space-y-1">
+                            <li>• Formation "Agrément Petite Ourse"</li>
+                            <li>• Formation "Animateur spécialisé 1★"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="py-20 bg-gradient-to-b from-gray-800 to-gray-900">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-8 text-white">
+                    Pour toute demande de renseignement(s)
+                </h2>
+                <div class="max-w-md mx-auto">
+                    <div class="bg-white p-8 rounded-2xl shadow-2xl">
+                        <div class="text-6xl mb-4">📱</div>
+                        <p class="text-gray-700 mb-6">
+                            Scannez le QR-CODE via la caméra WhatsApp
+                        </p>
+                        <div
+                            class="w-48 h-48 bg-gray-200 mx-auto rounded-lg flex items-center justify-center"
+                        >
+                            <div class="text-4xl text-gray-400">📷</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Kaus-Australis
+                        </h3>
+                        <p class="text-gray-400">
+                            Association d'astronomie basée à Thorens-Glières &
+                            Publier. Découvrez l'univers avec nous !
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Liens rapides
+                        </h3>
+                        <ul class="space-y-2 text-gray-400">
+                            <li>
+                                <a
+                                    href="formations.html"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Formations AFA</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="activites.html"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Nos activités</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="astrophoto.html"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Astrophotographie</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="contact.html"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Contact</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Photo du fond
+                        </h3>
+                        <p class="text-gray-400">NGC2237 par Fabien</p>
+                    </div>
+                </div>
+
+                <div
+                    class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500"
+                >
+                    <p>&copy; 2024 Kaus-Australis. Tous droits réservés.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

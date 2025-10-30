@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Info K-A - Kaus-Australis</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="bg-gray-900 text-white">
+        <!-- Navigation -->
+        <nav
+            class="fixed top-0 w-full bg-black/80 backdrop-blur-sm z-50 border-b border-purple-900/30"
+        >
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-3">
+                        <div class="text-2xl font-bold text-purple-400">🌟</div>
+                        <h1
+                            class="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent"
+                        >
+                            <a href="index.html">KAUS-AUSTRALIS</a>
+                        </h1>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button
+                        id="mobile-menu-btn"
+                        class="md:hidden text-white p-2"
+                    >
+                        <i class="fas fa-bars"></i>
+                    </button>
+
+                    <!-- Desktop menu -->
+                    <ul class="hidden md:flex space-x-6">
+                        <li>
+                            <a href="index.html" class="nav-link">Accueil</a>
+                        </li>
+                        <li>
+                            <a href="activites.html" class="nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="nav-link active"
+                                >Info K-A</a
+                            >
+                        </li>
+                        <li>
+                            <a href="formations.html" class="nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="nav-link">À propos</a>
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile menu -->
+                <div id="mobile-menu" class="md:hidden hidden mt-4 pb-4">
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" class="block nav-link"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a href="activites.html" class="block nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="block nav-link active"
+                                >Info K-A</a
+                            >
+                        </li>
+                        <li>
+                            <a href="formations.html" class="block nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="block nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="block nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="block nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="block nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="block nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="block nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="block nav-link"
+                                >À propos</a
+                            >
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="block nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section
+            class="relative h-96 flex items-center justify-center overflow-hidden mt-16"
+        >
+            <div class="stars-bg absolute inset-0"></div>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-purple-900/20 to-gray-900"
+            ></div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+                <div class="text-5xl mb-4">ℹ️</div>
+                <h1
+                    class="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent"
+                >
+                    Info K-A
+                </h1>
+                <p class="text-xl text-gray-300">
+                    Informations pratiques et actualités de l'association
+                </p>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="py-20 bg-gradient-to-b from-gray-900 to-gray-800">
+            <div class="container mx-auto px-4">
+                <!-- Informations générales -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Informations Générales
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Horaires -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4 text-blue-400">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-blue-400">
+                                    Horaires
+                                </h3>
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="bg-blue-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-blue-400 mb-2"
+                                    >
+                                        Observations
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>• Vendredis : 20h30 - 23h30</li>
+                                        <li>• Samedis : 20h00 - minuit</li>
+                                        <li>• Selon conditions météo</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-purple-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-purple-400 mb-2"
+                                    >
+                                        Formations
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>• Mardis : 19h30 - 22h00</li>
+                                        <li>• Weekends spéciaux</li>
+                                        <li>• Calendrier annuel</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Lieux -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4 text-green-400">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-green-400">
+                                    Lieux d'activité
+                                </h3>
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="bg-green-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-green-400 mb-2"
+                                    >
+                                        Site principal
+                                    </h4>
+                                    <p class="text-sm text-gray-300">
+                                        Thorens-Glières<br />
+                                        Altitude : 900m<br />
+                                        Pollution lumineuse faible
+                                    </p>
+                                </div>
+
+                                <div class="bg-teal-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-teal-400 mb-2"
+                                    >
+                                        Site secondaire
+                                    </h4>
+                                    <p class="text-sm text-gray-300">
+                                        Publier<br />
+                                        Bord du lac Léman<br />
+                                        Formations et réunions
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Matériel -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4 text-purple-400">
+                                    <i class="fas fa-telescope"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-purple-400">
+                                    Matériel disponible
+                                </h3>
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="bg-purple-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-purple-400 mb-2"
+                                    >
+                                        Télescopes
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>• Newton 200/1000 sur EQ6</li>
+                                        <li>• Schmidt-Cassegrain 280/2800</li>
+                                        <li>• Réfracteur 120/1000 ED</li>
+                                        <li>• Dobson 400/1800</li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-indigo-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-indigo-400 mb-2"
+                                    >
+                                        Accessoires
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>• Oculaires variés</li>
+                                        <li>• Filtres spécialisés</li>
+                                        <li>• Caméras CCD/CMOS</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Actualités -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Actualités & Événements
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Actualité 1 -->
+                        <div class="activity-card">
+                            <div class="mb-4">
+                                <span
+                                    class="bg-red-600 text-white px-3 py-1 rounded-full text-xs font-medium"
+                                >
+                                    NOUVEAU
+                                </span>
+                                <span class="text-gray-400 text-sm ml-3"
+                                    >15 Mars 2024</span
+                                >
+                            </div>
+
+                            <h3 class="text-xl font-bold text-yellow-400 mb-3">
+                                Nouvelle session AFA 1ère étoile
+                            </h3>
+
+                            <p class="text-gray-300 mb-4">
+                                Ouverture des inscriptions pour la session de
+                                printemps de la formation AFA 1ère étoile. Début
+                                des cours le 2 avril 2024.
+                            </p>
+
+                            <div class="flex justify-between items-center">
+                                <a
+                                    href="formations.html"
+                                    class="text-yellow-400 hover:text-yellow-300 transition-colors"
+                                >
+                                    En savoir plus →
+                                </a>
+                                <div class="text-sm text-gray-400">
+                                    <i class="fas fa-users mr-1"></i>
+                                    8 places disponibles
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actualité 2 -->
+                        <div class="activity-card">
+                            <div class="mb-4">
+                                <span
+                                    class="bg-blue-600 text-white px-3 py-1 rounded-full text-xs font-medium"
+                                >
+                                    ÉVÉNEMENT
+                                </span>
+                                <span class="text-gray-400 text-sm ml-3"
+                                    >22 Mars 2024</span
+                                >
+                            </div>
+
+                            <h3 class="text-xl font-bold text-blue-400 mb-3">
+                                Nuit de l'astronomie régionale
+                            </h3>
+
+                            <p class="text-gray-300 mb-4">
+                                Participation à la grande nuit de l'astronomie
+                                organisée par les associations de Haute-Savoie.
+                                Observations publiques gratuites.
+                            </p>
+
+                            <div class="flex justify-between items-center">
+                                <a
+                                    href="agenda.html"
+                                    class="text-blue-400 hover:text-blue-300 transition-colors"
+                                >
+                                    Programme →
+                                </a>
+                                <div class="text-sm text-gray-400">
+                                    <i class="fas fa-map-marker-alt mr-1"></i>
+                                    Thorens-Glières
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actualité 3 -->
+                        <div class="activity-card">
+                            <div class="mb-4">
+                                <span
+                                    class="bg-green-600 text-white px-3 py-1 rounded-full text-xs font-medium"
+                                >
+                                    SUCCÈS
+                                </span>
+                                <span class="text-gray-400 text-sm ml-3"
+                                    >10 Mars 2024</span
+                                >
+                            </div>
+
+                            <h3 class="text-xl font-bold text-green-400 mb-3">
+                                Certification AFA 2ème étoile
+                            </h3>
+
+                            <p class="text-gray-300 mb-4">
+                                Félicitations aux 6 membres qui ont obtenu leur
+                                certification AFA 2ème étoile lors de la session
+                                d'hiver !
+                            </p>
+
+                            <div class="flex justify-between items-center">
+                                <a
+                                    href="resultats.html"
+                                    class="text-green-400 hover:text-green-300 transition-colors"
+                                >
+                                    Voir les résultats →
+                                </a>
+                                <div class="text-sm text-gray-400">
+                                    <i class="fas fa-trophy mr-1"></i>
+                                    100% de réussite
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actualité 4 -->
+                        <div class="activity-card">
+                            <div class="mb-4">
+                                <span
+                                    class="bg-purple-600 text-white px-3 py-1 rounded-full text-xs font-medium"
+                                >
+                                    MATÉRIEL
+                                </span>
+                                <span class="text-gray-400 text-sm ml-3"
+                                    >5 Mars 2024</span
+                                >
+                            </div>
+
+                            <h3 class="text-xl font-bold text-purple-400 mb-3">
+                                Nouveau télescope Dobson 400mm
+                            </h3>
+
+                            <p class="text-gray-300 mb-4">
+                                Acquisition d'un télescope Dobson de 400mm pour
+                                les observations de ciel profond. Première
+                                utilisation lors de la prochaine soirée.
+                            </p>
+
+                            <div class="flex justify-between items-center">
+                                <a
+                                    href="astrophoto.html"
+                                    class="text-purple-400 hover:text-purple-300 transition-colors"
+                                >
+                                    Photos du matériel →
+                                </a>
+                                <div class="text-sm text-gray-400">
+                                    <i class="fas fa-telescope mr-1"></i>
+                                    f/4.5 - 1800mm
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Règlement et informations pratiques -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Informations Pratiques
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-red-400 to-pink-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Règlement -->
+                        <div class="activity-card">
+                            <h3
+                                class="text-2xl font-bold text-red-400 mb-6 text-center"
+                            >
+                                <i class="fas fa-file-alt mr-2"></i>
+                                Règlement intérieur
+                            </h3>
+
+                            <div class="space-y-4">
+                                <div>
+                                    <h4 class="font-semibold text-red-400 mb-2">
+                                        Participation aux activités
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Respect des horaires et consignes
+                                            de sécurité
+                                        </li>
+                                        <li>
+                                            • Préservation du matériel de
+                                            l'association
+                                        </li>
+                                        <li>
+                                            • Comportement respectueux envers
+                                            les autres membres
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div>
+                                    <h4 class="font-semibold text-red-400 mb-2">
+                                        Formations
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Assiduité obligatoire (80%
+                                            minimum)
+                                        </li>
+                                        <li>
+                                            • Participation active aux exercices
+                                            pratiques
+                                        </li>
+                                        <li>
+                                            • Validation des acquis en fin de
+                                            formation
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div>
+                                    <h4 class="font-semibold text-red-400 mb-2">
+                                        Observations
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Utilisation d'éclairage rouge
+                                            uniquement
+                                        </li>
+                                        <li>
+                                            • Silence lors des observations
+                                            guidées
+                                        </li>
+                                        <li>
+                                            • Rangement du matériel en fin de
+                                            séance
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Conseils pratiques -->
+                        <div class="activity-card">
+                            <h3
+                                class="text-2xl font-bold text-pink-400 mb-6 text-center"
+                            >
+                                <i class="fas fa-lightbulb mr-2"></i>
+                                Conseils pratiques
+                            </h3>
+
+                            <div class="space-y-4">
+                                <div>
+                                    <h4
+                                        class="font-semibold text-pink-400 mb-2"
+                                    >
+                                        Que porter ?
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Vêtements chauds (température -5 à
+                                            -10°C la nuit)
+                                        </li>
+                                        <li>• Chaussures antidérapantes</li>
+                                        <li>
+                                            • Gants fins pour manipuler les
+                                            instruments
+                                        </li>
+                                        <li>• Bonnet et écharpe recommandés</li>
+                                    </ul>
+                                </div>
+
+                                <div>
+                                    <h4
+                                        class="font-semibold text-pink-400 mb-2"
+                                    >
+                                        Que apporter ?
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Lampe rouge ou frontale avec
+                                            filtre rouge
+                                        </li>
+                                        <li>• Carnet de notes et stylo</li>
+                                        <li>• Boisson chaude en thermos</li>
+                                        <li>• Chaise pliante (optionnel)</li>
+                                    </ul>
+                                </div>
+
+                                <div>
+                                    <h4
+                                        class="font-semibold text-pink-400 mb-2"
+                                    >
+                                        Applications utiles
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • SkySafari ou Star Walk 2 (cartes
+                                            du ciel)
+                                        </li>
+                                        <li>
+                                            • ISS Detector (passage de l'ISS)
+                                        </li>
+                                        <li>
+                                            • Clear Outside (prévisions météo
+                                            astronomiques)
+                                        </li>
+                                        <li>
+                                            • PhotoPills (planification photo)
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="text-center">
+                    <div
+                        class="bg-gradient-to-r from-purple-600 to-blue-600 p-8 rounded-2xl shadow-2xl"
+                    >
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Restez Informé
+                        </h2>
+                        <p class="text-xl text-purple-100 mb-6">
+                            Suivez nos actualités et ne manquez aucun événement
+                            astronomique
+                        </p>
+                        <div
+                            class="flex flex-col sm:flex-row gap-4 justify-center"
+                        >
+                            <a href="contact.html" class="btn-primary">
+                                <i class="fas fa-bell mr-2"></i>
+                                S'abonner aux infos
+                            </a>
+                            <a href="agenda.html" class="btn-secondary">
+                                <i class="fas fa-calendar mr-2"></i>
+                                Voir l'agenda
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Kaus-Australis
+                        </h3>
+                        <p class="text-gray-400">
+                            Retrouvez toutes les informations pratiques pour
+                            participer à nos activités astronomiques.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Infos utiles
+                        </h3>
+                        <ul class="space-y-2 text-gray-400">
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Règlement intérieur</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Conseils pratiques</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Calendrier des activités</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Matériel disponible</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Actualités
+                        </h3>
+                        <ul class="space-y-2 text-gray-400 text-sm">
+                            <li>Inscriptions AFA 1ère étoile ouvertes</li>
+                            <li>Nouveau télescope Dobson 400mm</li>
+                            <li>Nuit de l'astronomie le 22 mars</li>
+                            <li>Résultats formations hiver 2024</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500"
+                >
+                    <p>
+                        &copy; 2024 Kaus-Australis. Toutes les informations
+                        pratiques.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

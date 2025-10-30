@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Agenda de l'Univers - Kaus-Australis</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <script src="navbar.js"></script>
+    <script src="footer.js"></script>
+    <body class="bg-gray-900 text-white">
+        <!-- Navigation will be injected automatically by navbar.js -->
+
+        <!-- Hero Section -->
+        <section
+            class="relative h-96 flex items-center justify-center overflow-hidden"
+        >
+            <!-- Background with stars animation -->
+            <div class="stars-bg absolute inset-0"></div>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-purple-900/20 to-gray-900"
+            ></div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+                <div class="mb-6">
+                    <div class="text-5xl mb-4 animate-pulse">🌌</div>
+                    <h1
+                        class="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-purple-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent"
+                    >
+                        AGENDA DE L'UNIVERS
+                    </h1>
+                    <p class="text-xl text-gray-300 leading-relaxed">
+                        Découvrez les événements astronomiques à ne pas manquer
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="container mx-auto px-4 py-16">
+            <!-- Current Month Highlights -->
+            <section class="mb-16">
+                <div class="text-center mb-12">
+                    <h2
+                        class="text-3xl md:text-4xl font-bold mb-4 bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent"
+                    >
+                        Événements du Mois
+                    </h2>
+                    <p class="text-gray-300 text-lg">
+                        Les phénomènes astronomiques remarquables à observer
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Moon Phases -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">🌙</div>
+                        <h3 class="text-xl font-bold mb-3 text-purple-300">
+                            Phases Lunaires
+                        </h3>
+                        <div class="space-y-3">
+                            <div
+                                class="flex justify-between items-center p-3 bg-gray-800 rounded-lg"
+                            >
+                                <span>Nouvelle Lune</span>
+                                <span class="text-purple-400 font-semibold"
+                                    >15 Nov</span
+                                >
+                            </div>
+                            <div
+                                class="flex justify-between items-center p-3 bg-gray-800 rounded-lg"
+                            >
+                                <span>Premier Quartier</span>
+                                <span class="text-purple-400 font-semibold"
+                                    >23 Nov</span
+                                >
+                            </div>
+                            <div
+                                class="flex justify-between items-center p-3 bg-gray-800 rounded-lg"
+                            >
+                                <span>Pleine Lune</span>
+                                <span class="text-purple-400 font-semibold"
+                                    >30 Nov</span
+                                >
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Planet Visibility -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">🪐</div>
+                        <h3 class="text-xl font-bold mb-3 text-blue-300">
+                            Visibilité des Planètes
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="p-3 bg-gray-800 rounded-lg">
+                                <div
+                                    class="flex justify-between items-center mb-2"
+                                >
+                                    <span class="font-semibold">Jupiter</span>
+                                    <span class="text-green-400"
+                                        >Excellent</span
+                                    >
+                                </div>
+                                <p class="text-sm text-gray-400">
+                                    Visible toute la nuit
+                                </p>
+                            </div>
+                            <div class="p-3 bg-gray-800 rounded-lg">
+                                <div
+                                    class="flex justify-between items-center mb-2"
+                                >
+                                    <span class="font-semibold">Saturne</span>
+                                    <span class="text-yellow-400">Bon</span>
+                                </div>
+                                <p class="text-sm text-gray-400">
+                                    Début de soirée
+                                </p>
+                            </div>
+                            <div class="p-3 bg-gray-800 rounded-lg">
+                                <div
+                                    class="flex justify-between items-center mb-2"
+                                >
+                                    <span class="font-semibold">Mars</span>
+                                    <span class="text-orange-400">Moyen</span>
+                                </div>
+                                <p class="text-sm text-gray-400">Fin de nuit</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Special Events -->
+                    <div class="activity-card">
+                        <div class="text-4xl mb-4 text-center">⭐</div>
+                        <h3 class="text-xl font-bold mb-3 text-cyan-300">
+                            Événements Spéciaux
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="p-3 bg-gray-800 rounded-lg">
+                                <div class="font-semibold text-purple-400 mb-1">
+                                    20 Nov - 22h00
+                                </div>
+                                <p class="text-sm">Maximum des Léonides</p>
+                            </div>
+                            <div class="p-3 bg-gray-800 rounded-lg">
+                                <div class="font-semibold text-purple-400 mb-1">
+                                    25 Nov - 18h30
+                                </div>
+                                <p class="text-sm">Conjonction Lune-Vénus</p>
+                            </div>
+                            <div class="p-3 bg-gray-800 rounded-lg">
+                                <div class="font-semibold text-purple-400 mb-1">
+                                    28 Nov - 21h15
+                                </div>
+                                <p class="text-sm">Occultation de Jupiter</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Monthly Calendar -->
+            <section class="mb-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4 text-purple-300">
+                        Calendrier Astronomique
+                    </h2>
+                    <p class="text-gray-400">
+                        Planifiez vos observations avec notre calendrier
+                        détaillé
+                    </p>
+                </div>
+
+                <div class="activity-card max-w-4xl mx-auto">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead>
+                                <tr class="border-b border-gray-600">
+                                    <th class="text-left p-3 text-purple-300">
+                                        Date
+                                    </th>
+                                    <th class="text-left p-3 text-purple-300">
+                                        Heure
+                                    </th>
+                                    <th class="text-left p-3 text-purple-300">
+                                        Événement
+                                    </th>
+                                    <th class="text-left p-3 text-purple-300">
+                                        Visibilité
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody class="space-y-2">
+                                <tr class="border-b border-gray-700">
+                                    <td class="p-3 font-semibold">15 Nov</td>
+                                    <td class="p-3 text-gray-400">--:--</td>
+                                    <td class="p-3">Nouvelle Lune</td>
+                                    <td class="p-3">
+                                        <span
+                                            class="px-2 py-1 bg-green-600 rounded text-xs"
+                                            >Excellent</span
+                                        >
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-700">
+                                    <td class="p-3 font-semibold">18 Nov</td>
+                                    <td class="p-3 text-gray-400">05:30</td>
+                                    <td class="p-3">Maximum des Léonides</td>
+                                    <td class="p-3">
+                                        <span
+                                            class="px-2 py-1 bg-yellow-600 rounded text-xs"
+                                            >Bon</span
+                                        >
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-700">
+                                    <td class="p-3 font-semibold">23 Nov</td>
+                                    <td class="p-3 text-gray-400">09:50</td>
+                                    <td class="p-3">
+                                        Premier Quartier de Lune
+                                    </td>
+                                    <td class="p-3">
+                                        <span
+                                            class="px-2 py-1 bg-blue-600 rounded text-xs"
+                                            >Moyen</span
+                                        >
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-700">
+                                    <td class="p-3 font-semibold">25 Nov</td>
+                                    <td class="p-3 text-gray-400">18:30</td>
+                                    <td class="p-3">Conjonction Lune-Vénus</td>
+                                    <td class="p-3">
+                                        <span
+                                            class="px-2 py-1 bg-green-600 rounded text-xs"
+                                            >Excellent</span
+                                        >
+                                    </td>
+                                </tr>
+                                <tr class="border-b border-gray-700">
+                                    <td class="p-3 font-semibold">30 Nov</td>
+                                    <td class="p-3 text-gray-400">09:17</td>
+                                    <td class="p-3">Pleine Lune</td>
+                                    <td class="p-3">
+                                        <span
+                                            class="px-2 py-1 bg-red-600 rounded text-xs"
+                                            >Difficile</span
+                                        >
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ISS Passes -->
+            <section class="mb-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4 text-blue-300">
+                        Passages de l'ISS
+                    </h2>
+                    <p class="text-gray-400">
+                        Observez la Station Spatiale Internationale depuis
+                        Annecy
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="activity-card">
+                        <h3 class="text-xl font-bold mb-4 text-center">
+                            🛰️ Prochains Passages Visibles
+                        </h3>
+                        <div class="space-y-3">
+                            <div
+                                class="p-4 bg-gray-800 rounded-lg border-l-4 border-green-400"
+                            >
+                                <div
+                                    class="flex justify-between items-center mb-2"
+                                >
+                                    <span class="font-bold text-green-400"
+                                        >18 Nov - 19:45</span
+                                    >
+                                    <span
+                                        class="text-xs bg-green-600 px-2 py-1 rounded"
+                                        >Excellent</span
+                                    >
+                                </div>
+                                <div class="text-sm text-gray-400 space-y-1">
+                                    <p>Durée: 6 min | Magnitude: -3.8</p>
+                                    <p>
+                                        Apparition: NO (10°) → Culmination: N
+                                        (60°) → Disparition: ESE (10°)
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="p-4 bg-gray-800 rounded-lg border-l-4 border-yellow-400"
+                            >
+                                <div
+                                    class="flex justify-between items-center mb-2"
+                                >
+                                    <span class="font-bold text-yellow-400"
+                                        >19 Nov - 18:56</span
+                                    >
+                                    <span
+                                        class="text-xs bg-yellow-600 px-2 py-1 rounded"
+                                        >Bon</span
+                                    >
+                                </div>
+                                <div class="text-sm text-gray-400 space-y-1">
+                                    <p>Durée: 4 min | Magnitude: -2.1</p>
+                                    <p>
+                                        Apparition: O (10°) → Culmination: SO
+                                        (35°) → Disparition: S (10°)
+                                    </p>
+                                </div>
+                            </div>
+                            <div
+                                class="p-4 bg-gray-800 rounded-lg border-l-4 border-blue-400"
+                            >
+                                <div
+                                    class="flex justify-between items-center mb-2"
+                                >
+                                    <span class="font-bold text-blue-400"
+                                        >20 Nov - 20:34</span
+                                    >
+                                    <span
+                                        class="text-xs bg-blue-600 px-2 py-1 rounded"
+                                        >Moyen</span
+                                    >
+                                </div>
+                                <div class="text-sm text-gray-400 space-y-1">
+                                    <p>Durée: 2 min | Magnitude: -1.2</p>
+                                    <p>
+                                        Apparition: N (10°) → Culmination: NE
+                                        (25°) → Disparition: E (10°)
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="activity-card">
+                        <h3 class="text-xl font-bold mb-4 text-center">
+                            📍 Conseils d'Observation
+                        </h3>
+                        <div class="space-y-4">
+                            <div
+                                class="p-4 bg-gradient-to-r from-purple-800/30 to-blue-800/30 rounded-lg"
+                            >
+                                <h4 class="font-semibold text-purple-300 mb-2">
+                                    <i class="fas fa-map-marker-alt mr-2"></i>
+                                    Localisation
+                                </h4>
+                                <p class="text-sm text-gray-300">
+                                    Prévisions calculées pour Annecy (45.9°N,
+                                    6.1°E)
+                                </p>
+                            </div>
+                            <div
+                                class="p-4 bg-gradient-to-r from-green-800/30 to-teal-800/30 rounded-lg"
+                            >
+                                <h4 class="font-semibold text-green-300 mb-2">
+                                    <i class="fas fa-eye mr-2"></i>
+                                    Observation
+                                </h4>
+                                <p class="text-sm text-gray-300">
+                                    L'ISS apparaît comme une étoile brillante se
+                                    déplaçant rapidement
+                                </p>
+                            </div>
+                            <div
+                                class="p-4 bg-gradient-to-r from-orange-800/30 to-red-800/30 rounded-lg"
+                            >
+                                <h4 class="font-semibold text-orange-300 mb-2">
+                                    <i class="fas fa-clock mr-2"></i>
+                                    Timing
+                                </h4>
+                                <p class="text-sm text-gray-300">
+                                    Soyez présent 2-3 minutes avant l'heure
+                                    d'apparition
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Deep Sky Objects -->
+            <section class="mb-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold mb-4 text-cyan-300">
+                        Objets du Ciel Profond
+                    </h2>
+                    <p class="text-gray-400">
+                        Les meilleures cibles d'observation pour ce mois
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="activity-card">
+                        <div class="text-center mb-4">
+                            <div class="text-4xl mb-2">🌌</div>
+                            <h3 class="text-lg font-bold text-purple-300">
+                                M42 - Nébuleuse d'Orion
+                            </h3>
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <p>
+                                <span class="text-purple-400 font-semibold"
+                                    >Type:</span
+                                >
+                                Nébuleuse d'émission
+                            </p>
+                            <p>
+                                <span class="text-purple-400 font-semibold"
+                                    >Constellation:</span
+                                >
+                                Orion
+                            </p>
+                            <p>
+                                <span class="text-purple-400 font-semibold"
+                                    >Magnitude:</span
+                                >
+                                4.0
+                            </p>
+                            <p>
+                                <span class="text-purple-400 font-semibold"
+                                    >Meilleure observation:</span
+                                >
+                                22h-02h
+                            </p>
+                            <p class="text-gray-400 mt-3">
+                                Visible à l'œil nu, spectaculaire au télescope.
+                                Idéale pour débutants.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="text-center mb-4">
+                            <div class="text-4xl mb-2">⭐</div>
+                            <h3 class="text-lg font-bold text-blue-300">
+                                M45 - Amas des Pléiades
+                            </h3>
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <p>
+                                <span class="text-blue-400 font-semibold"
+                                    >Type:</span
+                                >
+                                Amas ouvert
+                            </p>
+                            <p>
+                                <span class="text-blue-400 font-semibold"
+                                    >Constellation:</span
+                                >
+                                Taureau
+                            </p>
+                            <p>
+                                <span class="text-blue-400 font-semibold"
+                                    >Magnitude:</span
+                                >
+                                1.6
+                            </p>
+                            <p>
+                                <span class="text-blue-400 font-semibold"
+                                    >Meilleure observation:</span
+                                >
+                                20h-01h
+                            </p>
+                            <p class="text-gray-400 mt-3">
+                                Les "Sept Sœurs" - magnifique aux jumelles et
+                                petits télescopes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="activity-card">
+                        <div class="text-center mb-4">
+                            <div class="text-4xl mb-2">🌠</div>
+                            <h3 class="text-lg font-bold text-cyan-300">
+                                M31 - Galaxie d'Andromède
+                            </h3>
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <p>
+                                <span class="text-cyan-400 font-semibold"
+                                    >Type:</span
+                                >
+                                Galaxie spirale
+                            </p>
+                            <p>
+                                <span class="text-cyan-400 font-semibold"
+                                    >Constellation:</span
+                                >
+                                Andromède
+                            </p>
+                            <p>
+                                <span class="text-cyan-400 font-semibold"
+                                    >Magnitude:</span
+                                >
+                                3.4
+                            </p>
+                            <p>
+                                <span class="text-cyan-400 font-semibold"
+                                    >Meilleure observation:</span
+                                >
+                                21h-23h
+                            </p>
+                            <p class="text-gray-400 mt-3">
+                                Notre galaxie voisine, visible à l'œil nu sous
+                                un ciel sombre.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="text-center">
+                <div class="activity-card max-w-2xl mx-auto">
+                    <h2 class="text-2xl font-bold mb-4 text-purple-300">
+                        Rejoignez nos Observations
+                    </h2>
+                    <p class="text-gray-300 mb-6">
+                        Participez à nos soirées d'observation pour découvrir
+                        ces merveilles avec nos télescopes et l'accompagnement
+                        de nos animateurs expérimentés.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a href="activites.html" class="btn-primary">
+                            <i class="fas fa-telescope mr-2"></i>
+                            Voir nos activités
+                        </a>
+                        <a href="contact.html" class="btn-secondary">
+                            <i class="fas fa-envelope mr-2"></i>
+                            Nous contacter
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer will be injected automatically by footer.js -->
+
+        <script src="script.js"></script>
+    </body>
+</html>

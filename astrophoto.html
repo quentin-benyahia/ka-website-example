@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Astrophotographie - Kaus-Australis</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="bg-gray-900 text-white">
+        <!-- Navigation -->
+        <nav
+            class="fixed top-0 w-full bg-black/80 backdrop-blur-sm z-50 border-b border-purple-900/30"
+        >
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-3">
+                        <div class="text-2xl font-bold text-purple-400">🌟</div>
+                        <h1
+                            class="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent"
+                        >
+                            <a href="index.html">KAUS-AUSTRALIS</a>
+                        </h1>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button
+                        id="mobile-menu-btn"
+                        class="md:hidden text-white p-2"
+                    >
+                        <i class="fas fa-bars"></i>
+                    </button>
+
+                    <!-- Desktop menu -->
+                    <ul class="hidden md:flex space-x-6">
+                        <li>
+                            <a href="index.html" class="nav-link">Accueil</a>
+                        </li>
+                        <li>
+                            <a href="activites.html" class="nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="nav-link">Info K-A</a>
+                        </li>
+                        <li>
+                            <a href="formations.html" class="nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="nav-link active"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="nav-link">À propos</a>
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile menu -->
+                <div id="mobile-menu" class="md:hidden hidden mt-4 pb-4">
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" class="block nav-link"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a href="activites.html" class="block nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="block nav-link"
+                                >Info K-A</a
+                            >
+                        </li>
+                        <li>
+                            <a href="formations.html" class="block nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="block nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="block nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="astrophoto.html"
+                                class="block nav-link active"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="block nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="block nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="block nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="block nav-link"
+                                >À propos</a
+                            >
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="block nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section
+            class="relative h-96 flex items-center justify-center overflow-hidden mt-16"
+        >
+            <div class="stars-bg absolute inset-0"></div>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-purple-900/20 to-gray-900"
+            ></div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+                <div class="text-5xl mb-4">📸</div>
+                <h1
+                    class="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent"
+                >
+                    Astrophotographie
+                </h1>
+                <p class="text-xl text-gray-300">
+                    Galerie et ressources pour l'astrophotographie
+                </p>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="py-20 bg-gradient-to-b from-gray-900 to-gray-800">
+            <div class="container mx-auto px-4">
+                <!-- Photo mise en avant -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Photo du Moment
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-pink-400 to-red-400 mx-auto mb-6"
+                        ></div>
+                        <p class="text-lg text-gray-300">
+                            NGC2237 par Fabien - Nébuleuse de la Rosette
+                        </p>
+                    </div>
+
+                    <div class="max-w-4xl mx-auto">
+                        <div class="activity-card">
+                            <div class="text-center">
+                                <!-- Placeholder for NGC2237 image -->
+                                <div
+                                    class="bg-gradient-to-br from-red-900 via-pink-900 to-purple-900 h-96 rounded-lg mb-6 flex items-center justify-center"
+                                >
+                                    <div class="text-center text-white">
+                                        <div class="text-6xl mb-4">🌹</div>
+                                        <h3 class="text-2xl font-bold mb-2">
+                                            NGC 2237
+                                        </h3>
+                                        <p class="text-lg">
+                                            Nébuleuse de la Rosette
+                                        </p>
+                                        <p class="text-sm opacity-75">
+                                            Par Fabien - Membre K-A
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="grid md:grid-cols-3 gap-6 text-sm">
+                                    <div class="bg-red-900/20 p-4 rounded">
+                                        <h4
+                                            class="font-semibold text-red-400 mb-2"
+                                        >
+                                            📷 Équipement
+                                        </h4>
+                                        <ul class="text-gray-300 space-y-1">
+                                            <li>• Newton 200/1000 f/5</li>
+                                            <li>• Monture EQ6-R Pro</li>
+                                            <li>• Caméra ASI2600MC Pro</li>
+                                            <li>• Filtre L-eXtreme</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="bg-pink-900/20 p-4 rounded">
+                                        <h4
+                                            class="font-semibold text-pink-400 mb-2"
+                                        >
+                                            ⚙️ Acquisition
+                                        </h4>
+                                        <ul class="text-gray-300 space-y-1">
+                                            <li>• 120 x 180s (6h total)</li>
+                                            <li>• Gain 100, -10°C</li>
+                                            <li>• Darks, Flats, Bias</li>
+                                            <li>• 3 nuits de prise de vue</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="bg-purple-900/20 p-4 rounded">
+                                        <h4
+                                            class="font-semibold text-purple-400 mb-2"
+                                        >
+                                            💻 Traitement
+                                        </h4>
+                                        <ul class="text-gray-300 space-y-1">
+                                            <li>• PixInsight</li>
+                                            <li>• Intégration + DBE</li>
+                                            <li>• Masques d'étoiles</li>
+                                            <li>• Photoshop finalisation</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Galerie des membres -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Galerie des Membres
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-cyan-400 to-blue-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Photo 1 - Nébuleuse d'Orion -->
+                        <div class="activity-card">
+                            <div
+                                class="bg-gradient-to-br from-orange-900 via-red-900 to-purple-900 h-48 rounded-lg mb-4 flex items-center justify-center"
+                            >
+                                <div class="text-center text-white">
+                                    <div class="text-3xl mb-2">🌟</div>
+                                    <p class="font-semibold">M42 - Orion</p>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <h3
+                                    class="text-lg font-semibold text-orange-400 mb-2"
+                                >
+                                    Nébuleuse d'Orion
+                                </h3>
+                                <p class="text-sm text-gray-400 mb-3">
+                                    Par Marie - Newton 250/1250
+                                </p>
+                                <div
+                                    class="flex justify-between text-xs text-gray-500"
+                                >
+                                    <span>45 x 120s</span>
+                                    <span>ASI183MC</span>
+                                    <span>Janvier 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Photo 2 - Galaxie d'Andromède -->
+                        <div class="activity-card">
+                            <div
+                                class="bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 h-48 rounded-lg mb-4 flex items-center justify-center"
+                            >
+                                <div class="text-center text-white">
+                                    <div class="text-3xl mb-2">🌌</div>
+                                    <p class="font-semibold">M31 - Andromède</p>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <h3
+                                    class="text-lg font-semibold text-blue-400 mb-2"
+                                >
+                                    Galaxie d'Andromède
+                                </h3>
+                                <p class="text-sm text-gray-400 mb-3">
+                                    Par Thomas - Réfracteur 80/600
+                                </p>
+                                <div
+                                    class="flex justify-between text-xs text-gray-500"
+                                >
+                                    <span>200 x 60s</span>
+                                    <span>Canon 6D</span>
+                                    <span>Septembre 2023</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Photo 3 - Jupiter -->
+                        <div class="activity-card">
+                            <div
+                                class="bg-gradient-to-br from-yellow-800 via-orange-800 to-red-800 h-48 rounded-lg mb-4 flex items-center justify-center"
+                            >
+                                <div class="text-center text-white">
+                                    <div class="text-3xl mb-2">🪐</div>
+                                    <p class="font-semibold">Jupiter</p>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <h3
+                                    class="text-lg font-semibold text-yellow-400 mb-2"
+                                >
+                                    Jupiter et ses lunes
+                                </h3>
+                                <p class="text-sm text-gray-400 mb-3">
+                                    Par Fabien - Schmidt-Cassegrain 280
+                                </p>
+                                <div
+                                    class="flex justify-between text-xs text-gray-500"
+                                >
+                                    <span>Video 90s</span>
+                                    <span>ASI290MC</span>
+                                    <span>Décembre 2023</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Photo 4 - Nébuleuse du Cygne -->
+                        <div class="activity-card">
+                            <div
+                                class="bg-gradient-to-br from-red-900 via-pink-900 to-blue-900 h-48 rounded-lg mb-4 flex items-center justify-center"
+                            >
+                                <div class="text-center text-white">
+                                    <div class="text-3xl mb-2">🦢</div>
+                                    <p class="font-semibold">NGC 7000</p>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <h3
+                                    class="text-lg font-semibold text-red-400 mb-2"
+                                >
+                                    Nébuleuse Amérique du Nord
+                                </h3>
+                                <p class="text-sm text-gray-400 mb-3">
+                                    Par Sophie - Objectif 200mm
+                                </p>
+                                <div
+                                    class="flex justify-between text-xs text-gray-500"
+                                >
+                                    <span>150 x 180s</span>
+                                    <span>ASI533MC</span>
+                                    <span>Août 2023</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Photo 5 - Saturne -->
+                        <div class="activity-card">
+                            <div
+                                class="bg-gradient-to-br from-yellow-900 via-amber-900 to-orange-900 h-48 rounded-lg mb-4 flex items-center justify-center"
+                            >
+                                <div class="text-center text-white">
+                                    <div class="text-3xl mb-2">🪐</div>
+                                    <p class="font-semibold">Saturne</p>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <h3
+                                    class="text-lg font-semibold text-amber-400 mb-2"
+                                >
+                                    Saturne et ses anneaux
+                                </h3>
+                                <p class="text-sm text-gray-400 mb-3">
+                                    Par Michel - Dobson 400/1800
+                                </p>
+                                <div
+                                    class="flex justify-between text-xs text-gray-500"
+                                >
+                                    <span>Video 120s</span>
+                                    <span>ASI224MC</span>
+                                    <span>Juillet 2023</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Photo 6 - Voie Lactée -->
+                        <div class="activity-card">
+                            <div
+                                class="bg-gradient-to-br from-purple-900 via-indigo-900 to-blue-900 h-48 rounded-lg mb-4 flex items-center justify-center"
+                            >
+                                <div class="text-center text-white">
+                                    <div class="text-3xl mb-2">🌌</div>
+                                    <p class="font-semibold">Voie Lactée</p>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <h3
+                                    class="text-lg font-semibold text-indigo-400 mb-2"
+                                >
+                                    Voie Lactée d'été
+                                </h3>
+                                <p class="text-sm text-gray-400 mb-3">
+                                    Par Julien - Objectif 14mm
+                                </p>
+                                <div
+                                    class="flex justify-between text-xs text-gray-500"
+                                >
+                                    <span>20 x 30s</span>
+                                    <span>Canon 5D IV</span>
+                                    <span>Juin 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ressources et tutoriels -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Ressources & Tutoriels
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-green-400 to-teal-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Guides débutants -->
+                        <div class="activity-card">
+                            <h3
+                                class="text-2xl font-bold text-green-400 mb-6 text-center"
+                            >
+                                <i class="fas fa-graduation-cap mr-2"></i>
+                                Guides Débutants
+                            </h3>
+
+                            <div class="space-y-4">
+                                <div class="bg-green-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-green-400 mb-2"
+                                    >
+                                        <i class="fas fa-camera mr-2"></i>
+                                        Premier setup astrophoto
+                                    </h4>
+                                    <p class="text-gray-300 text-sm mb-2">
+                                        Comment débuter en astrophotographie
+                                        avec un matériel simple
+                                    </p>
+                                    <a
+                                        href="#"
+                                        class="text-green-400 text-sm hover:text-green-300"
+                                    >
+                                        Lire le guide →
+                                    </a>
+                                </div>
+
+                                <div class="bg-teal-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-teal-400 mb-2"
+                                    >
+                                        <i class="fas fa-star mr-2"></i>
+                                        Mise en station polaire
+                                    </h4>
+                                    <p class="text-gray-300 text-sm mb-2">
+                                        Technique essentielle pour le suivi des
+                                        objets célestes
+                                    </p>
+                                    <a
+                                        href="#"
+                                        class="text-teal-400 text-sm hover:text-teal-300"
+                                    >
+                                        Voir le tutoriel →
+                                    </a>
+                                </div>
+
+                                <div class="bg-cyan-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-cyan-400 mb-2"
+                                    >
+                                        <i class="fas fa-moon mr-2"></i>
+                                        Planétaire vs ciel profond
+                                    </h4>
+                                    <p class="text-gray-300 text-sm mb-2">
+                                        Comprendre les différences et choisir sa
+                                        spécialité
+                                    </p>
+                                    <a
+                                        href="#"
+                                        class="text-cyan-400 text-sm hover:text-cyan-300"
+                                    >
+                                        Comparer les techniques →
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Techniques avancées -->
+                        <div class="activity-card">
+                            <h3
+                                class="text-2xl font-bold text-purple-400 mb-6 text-center"
+                            >
+                                <i class="fas fa-cogs mr-2"></i>
+                                Techniques Avancées
+                            </h3>
+
+                            <div class="space-y-4">
+                                <div class="bg-purple-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-purple-400 mb-2"
+                                    >
+                                        <i class="fas fa-layer-group mr-2"></i>
+                                        Traitement PixInsight
+                                    </h4>
+                                    <p class="text-gray-300 text-sm mb-2">
+                                        Workflow complet du prétraitement à la
+                                        finalisation
+                                    </p>
+                                    <a
+                                        href="#"
+                                        class="text-purple-400 text-sm hover:text-purple-300"
+                                    >
+                                        Suivre le workflow →
+                                    </a>
+                                </div>
+
+                                <div class="bg-indigo-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-indigo-400 mb-2"
+                                    >
+                                        <i class="fas fa-palette mr-2"></i>
+                                        Filtres et colorisation
+                                    </h4>
+                                    <p class="text-gray-300 text-sm mb-2">
+                                        Utilisation des filtres Ha, OIII, SII
+                                        pour le narrowband
+                                    </p>
+                                    <a
+                                        href="#"
+                                        class="text-indigo-400 text-sm hover:text-indigo-300"
+                                    >
+                                        Apprendre les filtres →
+                                    </a>
+                                </div>
+
+                                <div class="bg-pink-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-pink-400 mb-2"
+                                    >
+                                        <i class="fas fa-chart-line mr-2"></i>
+                                        Autoguidage et précision
+                                    </h4>
+                                    <p class="text-gray-300 text-sm mb-2">
+                                        Optimiser la précision pour les longues
+                                        poses
+                                    </p>
+                                    <a
+                                        href="#"
+                                        class="text-pink-400 text-sm hover:text-pink-300"
+                                    >
+                                        Maîtriser l'autoguidage →
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Matériel recommandé -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Matériel Recommandé
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-orange-400 to-red-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Budget débutant -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4 text-green-400">
+                                    💰
+                                </div>
+                                <h3 class="text-xl font-bold text-green-400">
+                                    Budget Débutant
+                                </h3>
+                                <p class="text-gray-400">500 - 1500€</p>
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="bg-green-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-green-400 text-sm mb-1"
+                                    >
+                                        Télescope
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Newton 150/750 sur EQ3-2 ou Maksutov
+                                        90/1250
+                                    </p>
+                                </div>
+
+                                <div class="bg-green-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-green-400 text-sm mb-1"
+                                    >
+                                        Caméra
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Canon EOS 600D défiltré ou ASI120MC
+                                    </p>
+                                </div>
+
+                                <div class="bg-green-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-green-400 text-sm mb-1"
+                                    >
+                                        Accessoires
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Bague T, adaptateur, filtres de base
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Budget intermédiaire -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4 text-blue-400">
+                                    💎
+                                </div>
+                                <h3 class="text-xl font-bold text-blue-400">
+                                    Budget Intermédiaire
+                                </h3>
+                                <p class="text-gray-400">1500 - 4000€</p>
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="bg-blue-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-blue-400 text-sm mb-1"
+                                    >
+                                        Télescope
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Newton 200/1000 f/5 ou Réfracteur 80ED
+                                    </p>
+                                </div>
+
+                                <div class="bg-blue-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-blue-400 text-sm mb-1"
+                                    >
+                                        Monture
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        EQ6-R Pro ou HEQ5 Pro
+                                    </p>
+                                </div>
+
+                                <div class="bg-blue-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-blue-400 text-sm mb-1"
+                                    >
+                                        Caméra
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        ASI183MC Pro ou ASI533MC Pro
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Budget avancé -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4 text-purple-400">
+                                    💎💎
+                                </div>
+                                <h3 class="text-xl font-bold text-purple-400">
+                                    Budget Avancé
+                                </h3>
+                                <p class="text-gray-400">4000€+</p>
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="bg-purple-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-purple-400 text-sm mb-1"
+                                    >
+                                        Télescope
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Réfracteur 130ED ou RC 250/2000
+                                    </p>
+                                </div>
+
+                                <div class="bg-purple-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-purple-400 text-sm mb-1"
+                                    >
+                                        Monture
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        EQ8-R Pro ou 10Micron GM1000
+                                    </p>
+                                </div>
+
+                                <div class="bg-purple-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-purple-400 text-sm mb-1"
+                                    >
+                                        Caméra
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        ASI2600MC Pro ou QHY600M
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="text-center">
+                    <div
+                        class="bg-gradient-to-r from-purple-600 to-blue-600 p-8 rounded-2xl shadow-2xl"
+                    >
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Partagez Vos Photos !
+                        </h2>
+                        <p class="text-xl text-purple-100 mb-6">
+                            Rejoignez notre communauté d'astrophotographes et
+                            partagez vos réalisations
+                        </p>
+                        <div
+                            class="flex flex-col sm:flex-row gap-4 justify-center"
+                        >
+                            <a href="formations.html" class="btn-primary">
+                                <i class="fas fa-camera mr-2"></i>
+                                Formation AFA 3ème étoile
+                            </a>
+                            <a href="contact.html" class="btn-secondary">
+                                <i class="fas fa-upload mr-2"></i>
+                                Soumettre une photo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Kaus-Australis
+                        </h3>
+                        <p class="text-gray-400">
+                            Découvrez l'astrophotographie avec notre communauté
+                            de passionnés. Galerie, tutoriels et formations
+                            disponibles.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Astrophotographie
+                        </h3>
+                        <ul class="space-y-2 text-gray-400">
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Galerie des membres</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Tutoriels débutants</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Techniques avancées</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Matériel recommandé</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Photo du fond
+                        </h3>
+                        <p class="text-gray-400 mb-4">
+                            NGC2237 (Nébuleuse de la Rosette) photographiée par
+                            Fabien, membre de notre association.
+                        </p>
+                        <p class="text-sm text-gray-500">
+                            Newton 200/1000 + ASI2600MC Pro
+                        </p>
+                    </div>
+                </div>
+
+                <div
+                    class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500"
+                >
+                    <p>
+                        &copy; 2024 Kaus-Australis. Galerie astrophotographie.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

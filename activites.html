@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Activités - Kaus-Australis</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="bg-gray-900 text-white">
+        <!-- Navigation -->
+        <nav
+            class="fixed top-0 w-full bg-black/80 backdrop-blur-sm z-50 border-b border-purple-900/30"
+        >
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-3">
+                        <div class="text-2xl font-bold text-purple-400">🌟</div>
+                        <h1
+                            class="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent"
+                        >
+                            <a href="index.html">KAUS-AUSTRALIS</a>
+                        </h1>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button
+                        id="mobile-menu-btn"
+                        class="md:hidden text-white p-2"
+                    >
+                        <i class="fas fa-bars"></i>
+                    </button>
+
+                    <!-- Desktop menu -->
+                    <ul class="hidden md:flex space-x-6">
+                        <li>
+                            <a href="index.html" class="nav-link">Accueil</a>
+                        </li>
+                        <li>
+                            <a href="activites.html" class="nav-link active"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="nav-link">Info K-A</a>
+                        </li>
+                        <li>
+                            <a href="formations.html" class="nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="nav-link">À propos</a>
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile menu -->
+                <div id="mobile-menu" class="md:hidden hidden mt-4 pb-4">
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" class="block nav-link"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a
+                                href="activites.html"
+                                class="block nav-link active"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="block nav-link"
+                                >Info K-A</a
+                            >
+                        </li>
+                        <li>
+                            <a href="formations.html" class="block nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="block nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="block nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="block nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="block nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="block nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="block nav-link"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="block nav-link"
+                                >À propos</a
+                            >
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="block nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section
+            class="relative h-96 flex items-center justify-center overflow-hidden mt-16"
+        >
+            <div class="stars-bg absolute inset-0"></div>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-purple-900/20 to-gray-900"
+            ></div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+                <div class="text-5xl mb-4">🔭</div>
+                <h1
+                    class="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent"
+                >
+                    Nos Activités
+                </h1>
+                <p class="text-xl text-gray-300">
+                    Découvrez l'astronomie à travers nos diverses activités
+                </p>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="py-20 bg-gradient-to-b from-gray-900 to-gray-800">
+            <div class="container mx-auto px-4">
+                <!-- Observations Section -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Observations & Animations
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-purple-400 to-blue-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Observation "La tête dans les étoiles" -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-6xl mb-4">✨</div>
+                                <h3
+                                    class="text-2xl font-bold text-purple-400 mb-2"
+                                >
+                                    "La tête dans les étoiles"
+                                </h3>
+                            </div>
+
+                            <div class="space-y-4">
+                                <p class="text-gray-300">
+                                    Nos soirées d'observation vous permettent de
+                                    découvrir les merveilles cachées du ciel.
+                                </p>
+
+                                <div class="bg-gray-700/50 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-yellow-400 mb-2"
+                                    >
+                                        <i class="fas fa-calendar mr-2"></i>
+                                        Programme des observations
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Observation de la Lune et ses
+                                            cratères
+                                        </li>
+                                        <li>
+                                            • Planètes visibles selon la saison
+                                        </li>
+                                        <li>
+                                            • Nébuleuses et galaxies lointaines
+                                        </li>
+                                        <li>
+                                            • Amas d'étoiles et constellations
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-purple-900/30 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-purple-400 mb-2"
+                                    >
+                                        <i class="fas fa-info-circle mr-2"></i>
+                                        Informations pratiques
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Accessible à tous (enfants et
+                                            adultes)
+                                        </li>
+                                        <li>
+                                            • Matériel fourni par l'association
+                                        </li>
+                                        <li>• Prévoir des vêtements chauds</li>
+                                        <li>• Lampe rouge recommandée</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ateliers pratiques -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-6xl mb-4">🛠️</div>
+                                <h3
+                                    class="text-2xl font-bold text-blue-400 mb-2"
+                                >
+                                    Ateliers pratiques
+                                </h3>
+                            </div>
+
+                            <div class="space-y-4">
+                                <p class="text-gray-300">
+                                    Apprenez à utiliser et entretenir votre
+                                    matériel d'observation astronomique.
+                                </p>
+
+                                <div class="bg-gray-700/50 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-blue-400 mb-2"
+                                    >
+                                        <i class="fas fa-tools mr-2"></i>
+                                        Types d'ateliers
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>
+                                            • Réglage et collimation des
+                                            télescopes
+                                        </li>
+                                        <li>
+                                            • Utilisation des montures
+                                            équatoriales
+                                        </li>
+                                        <li>
+                                            • Initiation à l'astrophotographie
+                                        </li>
+                                        <li>
+                                            • Construction d'instruments simples
+                                        </li>
+                                    </ul>
+                                </div>
+
+                                <div class="bg-blue-900/30 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-cyan-400 mb-2"
+                                    >
+                                        <i class="fas fa-clock mr-2"></i>
+                                        Planning
+                                    </h4>
+                                    <ul class="text-sm text-gray-300 space-y-1">
+                                        <li>• Ateliers mensuels</li>
+                                        <li>• Groupes de 6-8 personnes max</li>
+                                        <li>• Durée : 2-3 heures</li>
+                                        <li>• Inscription obligatoire</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formations Section -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Formations Certifiantes
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Formation 1★ -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4">⭐</div>
+                                <h3 class="text-xl font-bold text-yellow-400">
+                                    AFA 1ère étoile
+                                </h3>
+                            </div>
+
+                            <div class="space-y-3">
+                                <p class="text-gray-300 text-sm">
+                                    Apprenez les bases de la mécanique céleste
+                                    et découvrez l'astronomie.
+                                </p>
+
+                                <div class="bg-yellow-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-yellow-400 text-sm mb-2"
+                                    >
+                                        Programme :
+                                    </h4>
+                                    <ul class="text-xs text-gray-300 space-y-1">
+                                        <li>• Système solaire</li>
+                                        <li>• Constellations</li>
+                                        <li>• Mouvement des astres</li>
+                                        <li>• Instruments d'observation</li>
+                                    </ul>
+                                </div>
+
+                                <a
+                                    href="formations.html"
+                                    class="btn-secondary text-sm"
+                                >
+                                    En savoir plus
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Formation 2★ -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4">⭐⭐</div>
+                                <h3 class="text-xl font-bold text-blue-400">
+                                    AFA 2ème étoile
+                                </h3>
+                            </div>
+
+                            <div class="space-y-3">
+                                <p class="text-gray-300 text-sm">
+                                    Évoluez dans vos connaissances
+                                    instrumentales & observationnelles.
+                                </p>
+
+                                <div class="bg-blue-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-blue-400 text-sm mb-2"
+                                    >
+                                        Programme :
+                                    </h4>
+                                    <ul class="text-xs text-gray-300 space-y-1">
+                                        <li>• Optique des télescopes</li>
+                                        <li>• Techniques d'observation</li>
+                                        <li>• Spectroscopie</li>
+                                        <li>• Photométrie</li>
+                                    </ul>
+                                </div>
+
+                                <a
+                                    href="formations.html"
+                                    class="btn-secondary text-sm"
+                                >
+                                    En savoir plus
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Formation 3★ -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-5xl mb-4">⭐⭐⭐</div>
+                                <h3 class="text-xl font-bold text-cyan-400">
+                                    AFA 3ème étoile
+                                </h3>
+                            </div>
+
+                            <div class="space-y-3">
+                                <p class="text-gray-300 text-sm">
+                                    Acquérez les bases des techniques
+                                    d'astrophotographie.
+                                </p>
+
+                                <div class="bg-cyan-900/20 p-3 rounded">
+                                    <h4
+                                        class="font-semibold text-cyan-400 text-sm mb-2"
+                                    >
+                                        Programme :
+                                    </h4>
+                                    <ul class="text-xs text-gray-300 space-y-1">
+                                        <li>• Techniques de prise de vue</li>
+                                        <li>• Traitement d'images</li>
+                                        <li>• Équipement spécialisé</li>
+                                        <li>• Post-traitement</li>
+                                    </ul>
+                                </div>
+
+                                <a
+                                    href="formations.html"
+                                    class="btn-secondary text-sm"
+                                >
+                                    En savoir plus
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events & Community -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Événements & Communauté
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-green-400 to-teal-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Événements spéciaux -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-6xl mb-4">🎯</div>
+                                <h3 class="text-2xl font-bold text-green-400">
+                                    Événements spéciaux
+                                </h3>
+                            </div>
+
+                            <div class="space-y-4">
+                                <ul class="text-gray-300 space-y-2">
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-star text-yellow-400 mr-3 mt-1"
+                                        ></i>
+                                        <span>Nuits des étoiles annuelles</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-moon text-blue-400 mr-3 mt-1"
+                                        ></i>
+                                        <span>Observations d'éclipses</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-meteor text-purple-400 mr-3 mt-1"
+                                        ></i>
+                                        <span>Soirées pluies de météores</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-users text-green-400 mr-3 mt-1"
+                                        ></i>
+                                        <span
+                                            >Rencontres inter-associations</span
+                                        >
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Projets collaboratifs -->
+                        <div class="activity-card">
+                            <div class="text-center mb-6">
+                                <div class="text-6xl mb-4">🤝</div>
+                                <h3 class="text-2xl font-bold text-teal-400">
+                                    Projets collaboratifs
+                                </h3>
+                            </div>
+
+                            <div class="space-y-4">
+                                <ul class="text-gray-300 space-y-2">
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-camera text-purple-400 mr-3 mt-1"
+                                        ></i>
+                                        <span>Astrophotographie en groupe</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-search text-cyan-400 mr-3 mt-1"
+                                        ></i>
+                                        <span>Observations scientifiques</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-graduation-cap text-yellow-400 mr-3 mt-1"
+                                        ></i>
+                                        <span
+                                            >Interventions en milieu
+                                            scolaire</span
+                                        >
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i
+                                            class="fas fa-globe text-blue-400 mr-3 mt-1"
+                                        ></i>
+                                        <span
+                                            >Participation à des programmes
+                                            internationaux</span
+                                        >
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="text-center">
+                    <div
+                        class="bg-gradient-to-r from-purple-600 to-blue-600 p-8 rounded-2xl shadow-2xl"
+                    >
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Rejoignez-nous !
+                        </h2>
+                        <p class="text-xl text-purple-100 mb-6">
+                            Découvrez l'univers en notre compagnie et développez
+                            votre passion pour l'astronomie
+                        </p>
+                        <div
+                            class="flex flex-col sm:flex-row gap-4 justify-center"
+                        >
+                            <a href="adhesion.html" class="btn-primary">
+                                <i class="fas fa-user-plus mr-2"></i>
+                                Adhérer à l'association
+                            </a>
+                            <a href="contact.html" class="btn-secondary">
+                                <i class="fas fa-envelope mr-2"></i>
+                                Nous contacter
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Kaus-Australis
+                        </h3>
+                        <p class="text-gray-400">
+                            Association d'astronomie basée à Thorens-Glières &
+                            Publier. Découvrez l'univers avec nous !
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Nos activités
+                        </h3>
+                        <ul class="space-y-2 text-gray-400">
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Observations nocturnes</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Formations AFA</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Ateliers pratiques</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#"
+                                    class="hover:text-purple-400 transition-colors"
+                                    >Astrophotographie</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Contact
+                        </h3>
+                        <ul class="space-y-2 text-gray-400">
+                            <li>
+                                <i class="fas fa-map-marker-alt mr-2"></i
+                                >Thorens-Glières & Publier
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope mr-2"></i
+                                >contact@kaus-australis.fr
+                            </li>
+                            <li>
+                                <i class="fas fa-phone mr-2"></i>WhatsApp
+                                disponible
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500"
+                >
+                    <p>&copy; 2024 Kaus-Australis. Tous droits réservés.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

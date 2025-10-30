@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Contact et don - Kaus-Australis</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+    </head>
+    <body class="bg-gray-900 text-white">
+        <!-- Navigation -->
+        <nav
+            class="fixed top-0 w-full bg-black/80 backdrop-blur-sm z-50 border-b border-purple-900/30"
+        >
+            <div class="container mx-auto px-4 py-3">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center space-x-3">
+                        <div class="text-2xl font-bold text-purple-400">🌟</div>
+                        <h1
+                            class="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent"
+                        >
+                            <a href="index.html">KAUS-AUSTRALIS</a>
+                        </h1>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <button
+                        id="mobile-menu-btn"
+                        class="md:hidden text-white p-2"
+                    >
+                        <i class="fas fa-bars"></i>
+                    </button>
+
+                    <!-- Desktop menu -->
+                    <ul class="hidden md:flex space-x-6">
+                        <li>
+                            <a href="index.html" class="nav-link">Accueil</a>
+                        </li>
+                        <li>
+                            <a href="activites.html" class="nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="nav-link">Info K-A</a>
+                        </li>
+                        <li>
+                            <a href="formations.html" class="nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="nav-link active"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="nav-link">À propos</a>
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile menu -->
+                <div id="mobile-menu" class="md:hidden hidden mt-4 pb-4">
+                    <ul class="space-y-2">
+                        <li>
+                            <a href="index.html" class="block nav-link"
+                                >Accueil</a
+                            >
+                        </li>
+                        <li>
+                            <a href="activites.html" class="block nav-link"
+                                >Activités</a
+                            >
+                        </li>
+                        <li>
+                            <a href="info.html" class="block nav-link"
+                                >Info K-A</a
+                            >
+                        </li>
+                        <li>
+                            <a href="formations.html" class="block nav-link"
+                                >Catalogue de formation</a
+                            >
+                        </li>
+                        <li>
+                            <a href="resultats.html" class="block nav-link"
+                                >Résultats 1ère étoile</a
+                            >
+                        </li>
+                        <li>
+                            <a href="agenda.html" class="block nav-link"
+                                >Agenda de l'univers</a
+                            >
+                        </li>
+                        <li>
+                            <a href="astrophoto.html" class="block nav-link"
+                                >Astrophotographie</a
+                            >
+                        </li>
+                        <li>
+                            <a href="sites.html" class="block nav-link"
+                                >Sites recommandés</a
+                            >
+                        </li>
+                        <li>
+                            <a href="adhesion.html" class="block nav-link"
+                                >Adhésion & groupes</a
+                            >
+                        </li>
+                        <li>
+                            <a href="contact.html" class="block nav-link active"
+                                >Contact et don</a
+                            >
+                        </li>
+                        <li>
+                            <a href="about.html" class="block nav-link"
+                                >À propos</a
+                            >
+                        </li>
+                        <li>
+                            <a href="documentation.html" class="block nav-link"
+                                >Documentation</a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section
+            class="relative h-96 flex items-center justify-center overflow-hidden mt-16"
+        >
+            <div class="stars-bg absolute inset-0"></div>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-purple-900/20 to-gray-900"
+            ></div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+                <div class="text-5xl mb-4">📞</div>
+                <h1
+                    class="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent"
+                >
+                    Contact & Don
+                </h1>
+                <p class="text-xl text-gray-300">
+                    Contactez-nous et soutenez nos activités
+                </p>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="py-20 bg-gradient-to-b from-gray-900 to-gray-800">
+            <div class="container mx-auto px-4">
+                <!-- Contact rapide WhatsApp -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Contact Rapide
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-green-400 to-teal-400 mx-auto mb-6"
+                        ></div>
+                        <p class="text-lg text-gray-300">
+                            Pour toute demande de renseignement(s)
+                        </p>
+                    </div>
+
+                    <div class="max-w-md mx-auto">
+                        <div class="activity-card text-center">
+                            <div class="text-6xl mb-6">📱</div>
+                            <h3 class="text-2xl font-bold text-green-400 mb-4">
+                                WhatsApp Direct
+                            </h3>
+                            <p class="text-gray-300 mb-6">
+                                Scannez le QR-CODE via la caméra WhatsApp pour
+                                dialoguer en direct avec un de nos membres selon
+                                disponibilité.
+                            </p>
+
+                            <!-- QR Code placeholder -->
+                            <div
+                                class="bg-white p-8 rounded-2xl mx-auto mb-6 max-w-xs"
+                            >
+                                <div
+                                    class="w-48 h-48 mx-auto bg-gray-800 rounded-lg flex items-center justify-center"
+                                >
+                                    <div class="text-center text-white">
+                                        <div class="text-4xl mb-2">📷</div>
+                                        <p class="text-sm">QR Code WhatsApp</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="bg-green-900/30 p-4 rounded-lg">
+                                <h4 class="font-semibold text-green-400 mb-2">
+                                    <i class="fas fa-clock mr-2"></i>
+                                    Disponibilité
+                                </h4>
+                                <ul class="text-sm text-gray-300 space-y-1">
+                                    <li>• Lundi - Vendredi : 18h00 - 21h00</li>
+                                    <li>• Samedi : 14h00 - 19h00</li>
+                                    <li>• Dimanche : Sur rdv</li>
+                                    <li>• Réponse sous 24h en général</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Moyens de contact -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Autres Moyens de Contact
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-blue-400 to-purple-400 mx-auto"
+                        ></div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <!-- Email -->
+                        <div class="activity-card text-center">
+                            <div class="text-4xl mb-4 text-blue-400">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-semibold text-blue-400 mb-3"
+                            >
+                                Email
+                            </h3>
+                            <p class="text-gray-300 text-sm mb-4">
+                                Pour les demandes détaillées et les inscriptions
+                                formations
+                            </p>
+                            <a
+                                href="mailto:contact@kaus-australis.fr"
+                                class="text-blue-400 hover:text-blue-300 transition-colors"
+                            >
+                                contact@kaus-australis.fr
+                            </a>
+                        </div>
+
+                        <!-- Téléphone -->
+                        <div class="activity-card text-center">
+                            <div class="text-4xl mb-4 text-green-400">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-semibold text-green-400 mb-3"
+                            >
+                                Téléphone
+                            </h3>
+                            <p class="text-gray-300 text-sm mb-4">
+                                Pour les urgences et informations rapides
+                            </p>
+                            <a
+                                href="tel:+33123456789"
+                                class="text-green-400 hover:text-green-300 transition-colors"
+                            >
+                                +33 1 23 45 67 89
+                            </a>
+                        </div>
+
+                        <!-- Adresse -->
+                        <div class="activity-card text-center">
+                            <div class="text-4xl mb-4 text-purple-400">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-semibold text-purple-400 mb-3"
+                            >
+                                Adresse
+                            </h3>
+                            <p class="text-gray-300 text-sm">
+                                Association Kaus-Australis<br />
+                                Thorens-Glières<br />
+                                74570 Haute-Savoie<br />
+                                France
+                            </p>
+                        </div>
+
+                        <!-- Réseaux sociaux -->
+                        <div class="activity-card text-center">
+                            <div class="text-4xl mb-4 text-cyan-400">
+                                <i class="fas fa-share-alt"></i>
+                            </div>
+                            <h3
+                                class="text-lg font-semibold text-cyan-400 mb-3"
+                            >
+                                Réseaux
+                            </h3>
+                            <div class="space-y-2 text-sm">
+                                <a
+                                    href="#"
+                                    class="block text-gray-300 hover:text-cyan-400 transition-colors"
+                                >
+                                    <i class="fab fa-facebook mr-2"></i>Facebook
+                                </a>
+                                <a
+                                    href="#"
+                                    class="block text-gray-300 hover:text-cyan-400 transition-colors"
+                                >
+                                    <i class="fab fa-instagram mr-2"></i
+                                    >Instagram
+                                </a>
+                                <a
+                                    href="#"
+                                    class="block text-gray-300 hover:text-cyan-400 transition-colors"
+                                >
+                                    <i class="fab fa-youtube mr-2"></i>YouTube
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulaire de contact -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Formulaire de Contact
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-yellow-400 to-orange-400 mx-auto mb-6"
+                        ></div>
+                        <p class="text-lg text-gray-300">
+                            Envoyez-nous un message détaillé
+                        </p>
+                    </div>
+
+                    <div class="max-w-2xl mx-auto">
+                        <div class="activity-card">
+                            <form class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label
+                                            class="block text-sm font-medium text-gray-300 mb-2"
+                                        >
+                                            Nom *
+                                        </label>
+                                        <input
+                                            type="text"
+                                            required
+                                            class="form-input w-full"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label
+                                            class="block text-sm font-medium text-gray-300 mb-2"
+                                        >
+                                            Prénom *
+                                        </label>
+                                        <input
+                                            type="text"
+                                            required
+                                            class="form-input w-full"
+                                        />
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label
+                                        class="block text-sm font-medium text-gray-300 mb-2"
+                                    >
+                                        Email *
+                                    </label>
+                                    <input
+                                        type="email"
+                                        required
+                                        class="form-input w-full"
+                                    />
+                                </div>
+
+                                <div>
+                                    <label
+                                        class="block text-sm font-medium text-gray-300 mb-2"
+                                    >
+                                        Téléphone
+                                    </label>
+                                    <input
+                                        type="tel"
+                                        class="form-input w-full"
+                                    />
+                                </div>
+
+                                <div>
+                                    <label
+                                        class="block text-sm font-medium text-gray-300 mb-2"
+                                    >
+                                        Sujet *
+                                    </label>
+                                    <select required class="form-input w-full">
+                                        <option value="">
+                                            Sélectionnez un sujet
+                                        </option>
+                                        <option value="information">
+                                            Demande d'information générale
+                                        </option>
+                                        <option value="formation">
+                                            Inscription à une formation
+                                        </option>
+                                        <option value="observation">
+                                            Participation aux observations
+                                        </option>
+                                        <option value="adhesion">
+                                            Adhésion à l'association
+                                        </option>
+                                        <option value="materiel">
+                                            Conseil matériel
+                                        </option>
+                                        <option value="autre">Autre</option>
+                                    </select>
+                                </div>
+
+                                <div>
+                                    <label
+                                        class="block text-sm font-medium text-gray-300 mb-2"
+                                    >
+                                        Message *
+                                    </label>
+                                    <textarea
+                                        required
+                                        rows="6"
+                                        class="form-input w-full"
+                                        placeholder="Décrivez votre demande ou vos questions..."
+                                    ></textarea>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <input
+                                        type="checkbox"
+                                        required
+                                        class="mt-1 mr-3"
+                                    />
+                                    <label class="text-sm text-gray-300">
+                                        J'accepte que mes données soient
+                                        utilisées pour répondre à ma demande.
+                                        Elles ne seront pas conservées au-delà
+                                        du traitement de celle-ci.
+                                    </label>
+                                </div>
+
+                                <div class="text-center">
+                                    <button type="submit" class="btn-primary">
+                                        <i class="fas fa-paper-plane mr-2"></i>
+                                        Envoyer le message
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section Don -->
+                <div class="mb-20">
+                    <div class="text-center mb-12">
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Soutenez Nos Activités
+                        </h2>
+                        <div
+                            class="w-24 h-1 bg-gradient-to-r from-pink-400 to-red-400 mx-auto mb-6"
+                        ></div>
+                        <p class="text-lg text-gray-300">
+                            Votre soutien nous aide à développer l'astronomie
+                            amateur
+                        </p>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Pourquoi donner -->
+                        <div class="activity-card">
+                            <h3
+                                class="text-2xl font-bold text-pink-400 mb-6 text-center"
+                            >
+                                <i class="fas fa-heart mr-2"></i>
+                                Pourquoi nous soutenir ?
+                            </h3>
+
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i
+                                        class="fas fa-telescope text-purple-400 mr-3 mt-1"
+                                    ></i>
+                                    <div>
+                                        <h4
+                                            class="font-semibold text-purple-400"
+                                        >
+                                            Équipement
+                                        </h4>
+                                        <p class="text-gray-300 text-sm">
+                                            Acquisition et maintenance de
+                                            télescopes pour les formations et
+                                            observations publiques
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <i
+                                        class="fas fa-graduation-cap text-blue-400 mr-3 mt-1"
+                                    ></i>
+                                    <div>
+                                        <h4 class="font-semibold text-blue-400">
+                                            Formation
+                                        </h4>
+                                        <p class="text-gray-300 text-sm">
+                                            Développement de nouveaux programmes
+                                            et supports pédagogiques
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <i
+                                        class="fas fa-users text-green-400 mr-3 mt-1"
+                                    ></i>
+                                    <div>
+                                        <h4
+                                            class="font-semibold text-green-400"
+                                        >
+                                            Accessibilité
+                                        </h4>
+                                        <p class="text-gray-300 text-sm">
+                                            Tarifs préférentiels pour les jeunes
+                                            et familles en difficulté
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-start">
+                                    <i
+                                        class="fas fa-star text-yellow-400 mr-3 mt-1"
+                                    ></i>
+                                    <div>
+                                        <h4
+                                            class="font-semibold text-yellow-400"
+                                        >
+                                            Événements
+                                        </h4>
+                                        <p class="text-gray-300 text-sm">
+                                            Organisation de soirées spéciales et
+                                            participation à des événements
+                                            régionaux
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Comment donner -->
+                        <div class="activity-card">
+                            <h3
+                                class="text-2xl font-bold text-red-400 mb-6 text-center"
+                            >
+                                <i class="fas fa-hand-holding-heart mr-2"></i>
+                                Comment nous aider ?
+                            </h3>
+
+                            <div class="space-y-6">
+                                <div class="bg-red-900/20 p-4 rounded-lg">
+                                    <h4 class="font-semibold text-red-400 mb-3">
+                                        Don financier
+                                    </h4>
+                                    <p class="text-gray-300 text-sm mb-3">
+                                        Virement bancaire ou chèque à l'ordre de
+                                        "Association Kaus-Australis"
+                                    </p>
+                                    <div class="text-xs text-gray-400">
+                                        IBAN : FR76 XXXX XXXX XXXX XXXX XXXX XXX
+                                    </div>
+                                </div>
+
+                                <div class="bg-orange-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-orange-400 mb-3"
+                                    >
+                                        Don de matériel
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Télescopes, oculaires, livres
+                                        d'astronomie en bon état
+                                    </p>
+                                </div>
+
+                                <div class="bg-green-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-green-400 mb-3"
+                                    >
+                                        Bénévolat
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Aide à l'animation, compétences
+                                        techniques, communication
+                                    </p>
+                                </div>
+
+                                <div class="bg-blue-900/20 p-4 rounded-lg">
+                                    <h4
+                                        class="font-semibold text-blue-400 mb-3"
+                                    >
+                                        Parrainage
+                                    </h4>
+                                    <p class="text-gray-300 text-sm">
+                                        Entreprises : soutien financier ou mise
+                                        à disposition de locaux
+                                    </p>
+                                </div>
+
+                                <div class="text-center">
+                                    <p class="text-sm text-gray-400 mb-4">
+                                        Tous les dons donnent lieu à un reçu
+                                        fiscal
+                                    </p>
+                                    <button class="btn-secondary">
+                                        <i class="fas fa-envelope mr-2"></i>
+                                        Nous contacter pour un don
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action -->
+                <div class="text-center">
+                    <div
+                        class="bg-gradient-to-r from-purple-600 to-blue-600 p-8 rounded-2xl shadow-2xl"
+                    >
+                        <h2 class="text-3xl font-bold mb-4 text-white">
+                            Une Question ? Un Projet ?
+                        </h2>
+                        <p class="text-xl text-purple-100 mb-6">
+                            N'hésitez pas à nous contacter, nous serons ravis de
+                            vous répondre !
+                        </p>
+                        <div
+                            class="flex flex-col sm:flex-row gap-4 justify-center"
+                        >
+                            <button class="btn-primary">
+                                <i class="fab fa-whatsapp mr-2"></i>
+                                WhatsApp Direct
+                            </button>
+                            <a href="adhesion.html" class="btn-secondary">
+                                <i class="fas fa-user-plus mr-2"></i>
+                                Rejoindre l'association
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Kaus-Australis
+                        </h3>
+                        <p class="text-gray-400">
+                            Association d'astronomie basée à Thorens-Glières &
+                            Publier. Contactez-nous pour découvrir l'univers !
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Contact rapide
+                        </h3>
+                        <ul class="space-y-2 text-gray-400">
+                            <li>
+                                <i
+                                    class="fab fa-whatsapp mr-2 text-green-400"
+                                ></i
+                                >WhatsApp prioritaire
+                            </li>
+                            <li>
+                                <i
+                                    class="fas fa-envelope mr-2 text-blue-400"
+                                ></i
+                                >contact@kaus-australis.fr
+                            </li>
+                            <li>
+                                <i class="fas fa-phone mr-2 text-green-400"></i
+                                >+33 1 23 45 67 89
+                            </li>
+                            <li>
+                                <i
+                                    class="fas fa-map-marker-alt mr-2 text-purple-400"
+                                ></i
+                                >Thorens-Glières & Publier
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-xl font-bold mb-4 text-purple-400">
+                            Horaires de contact
+                        </h3>
+                        <ul class="space-y-2 text-gray-400 text-sm">
+                            <li>Lundi - Vendredi : 18h00 - 21h00</li>
+                            <li>Samedi : 14h00 - 19h00</li>
+                            <li>Dimanche : Sur rendez-vous</li>
+                            <li>Réponse sous 24h</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-500"
+                >
+                    <p>&copy; 2024 Kaus-Australis. Tous droits réservés.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>

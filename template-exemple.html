@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Template Example - Kaus-Australis</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+            rel="stylesheet"
+        />
+        <!-- Include components -->
+        <script src="navbar.js"></script>
+        <script src="footer.js"></script>
+    </head>
+    <body class="bg-gray-900 text-white">
+        <!-- Navigation will be injected automatically by navbar.js -->
+
+        <!-- Hero Section -->
+        <section
+            class="relative h-96 flex items-center justify-center overflow-hidden"
+        >
+            <div class="stars-bg absolute inset-0"></div>
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-transparent via-purple-900/20 to-gray-900"
+            ></div>
+
+            <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+                <h1
+                    class="text-4xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-purple-400 via-blue-400 to-cyan-400 bg-clip-text text-transparent"
+                >
+                    PAGE TEMPLATE
+                </h1>
+                <p class="text-xl text-gray-300 leading-relaxed">
+                    Exemple d'une page utilisant les composants navbar et footer
+                </p>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="container mx-auto px-4 py-16">
+            <div class="activity-card max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-6 text-purple-300">
+                    🎯 Comment utiliser ce système de composants
+                </h2>
+
+                <div class="text-left space-y-6">
+                    <div class="p-6 bg-gray-800 rounded-lg">
+                        <h3 class="text-xl font-bold mb-3 text-green-400">
+                            <i class="fas fa-plus-circle mr-2"></i>
+                            1. Ajouter les scripts dans le &lt;head&gt;
+                        </h3>
+                        <pre
+                            class="bg-gray-900 p-4 rounded text-sm overflow-x-auto"
+                        ><code>&lt;script src="navbar.js">&lt;/script>
+&lt;script src="footer.js">&lt;/script></code></pre>
+                    </div>
+
+                    <div class="p-6 bg-gray-800 rounded-lg">
+                        <h3 class="text-xl font-bold mb-3 text-blue-400">
+                            <i class="fas fa-magic mr-2"></i>
+                            2. Supprimer le HTML de navigation et footer
+                        </h3>
+                        <p class="text-gray-300">
+                            Plus besoin de copier-coller la navbar et le footer
+                            ! Ils sont générés automatiquement.
+                        </p>
+                    </div>
+
+                    <div class="p-6 bg-gray-800 rounded-lg">
+                        <h3 class="text-xl font-bold mb-3 text-purple-400">
+                            <i class="fas fa-check-circle mr-2"></i>
+                            3. Avantages
+                        </h3>
+                        <ul class="text-gray-300 space-y-2">
+                            <li>
+                                ✅ <strong>DRY</strong> - Don't Repeat Yourself
+                            </li>
+                            <li>
+                                ✅ <strong>Maintenance facile</strong> - Un seul
+                                endroit à modifier
+                            </li>
+                            <li>
+                                ✅ <strong>Page active automatique</strong> -
+                                Détection auto de la page courante
+                            </li>
+                            <li>
+                                ✅ <strong>Cohérence garantie</strong> - Même
+                                navbar partout
+                            </li>
+                            <li>
+                                ✅ <strong>HTML plus léger</strong> - Moins de
+                                code répétitif
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 bg-gray-800 rounded-lg">
+                        <h3 class="text-xl font-bold mb-3 text-orange-400">
+                            <i class="fas fa-cogs mr-2"></i>
+                            4. Comment modifier la navbar
+                        </h3>
+                        <p class="text-gray-300 mb-3">
+                            Pour ajouter/modifier/supprimer des liens de
+                            navigation :
+                        </p>
+                        <ol
+                            class="text-gray-300 space-y-1 list-decimal list-inside"
+                        >
+                            <li>
+                                Ouvrir
+                                <code class="bg-gray-900 px-2 py-1 rounded"
+                                    >navbar.js</code
+                                >
+                            </li>
+                            <li>
+                                Modifier la variable
+                                <code class="bg-gray-900 px-2 py-1 rounded"
+                                    >navbarHTML</code
+                                >
+                            </li>
+                            <li>
+                                Sauvegarder → Toutes les pages sont mises à jour
+                                !
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer will be injected automatically by footer.js -->
+
+        <script src="script.js"></script>
+    </body>
+</html>
